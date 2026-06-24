@@ -1,2 +1,2 @@
 print("Hello world")
-print ("This is a new feature (button)")
+print ("This is a new feature (dropdown)")
